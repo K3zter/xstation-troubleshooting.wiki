@@ -2,7 +2,7 @@
 
 > **NOTE**: It is best to install xStation into a known working console. Some symptoms of console hardware failures can be similar to those of xStation installation issues, so ensuring the console works beforehand rules it out as a factor. If a console does not read discs, it may not be due to the disc drive so it is recommended to test the console with a known working optical drive before installing xStation.
 
-###Contents
+### Contents
 1. [Basic Checks](#basic-checks)
 2. [QSB Installation](#qsb-installation-checks)
     - [Test Points](#test-points)
