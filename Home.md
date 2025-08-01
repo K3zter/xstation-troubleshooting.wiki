@@ -45,13 +45,10 @@ Perform the same checks as above, but with the multimeter set to resistance mode
 
 ### Black screen on boot
 - **Symptom**: Console is unresponsive on power up - no boot screen, just black.
-- **Possible Cause**: This can be caused by one of the following:
-    - **No power to xStation**
-      This could be due to a blown fuse in the PlayStation or a short in the installation. Check for shorts using the instructions [here](#check-for-shorts) and clear any that you find. Check the fuses in the PS1 for continuity, any that are blown will need to be replaced. **NOTE**: If a fuse is blown in a previously working console, it was likely due to an installation problem such as a short, so ensure that is resolved before powering on the system again.
-    - **APLL wire missing or damaged**
-      If the APLL wire is not properly soldered, it will result in a black screen. Check for continuity and check for physical damage on the APLL wire. It is possible for the APLL wire to get pinched onto a ground plane during assembly, which may cause a short and blow a fuse. So if you still experience a black screen after replacing the APLL wire, check the fuses.
-    - **FFC cable installed incorrectly**
-      The xStation will not start if the FFC cable is not installed correctly. Ensure that it is properly seated in both ends and in the correct orientation, as seen in the [installation guide](https://github.com/x-station/xstation-releases/wiki) for your system.
+- **Possible Causes**: This can be caused by one of the following:
+    - **No power to xStation** - This could be due to a blown fuse in the PlayStation or a short in the installation. Check for shorts using the instructions [here](#check-for-shorts) and clear any that you find. Check the fuses in the PS1 for continuity, any that are blown will need to be replaced. **NOTE**: If a fuse is blown in a previously working console, it was likely due to an installation problem such as a short, so ensure that is resolved before powering on the system again.
+    - **APLL wire missing or damaged** - If the APLL wire is not properly soldered, it will result in a black screen. Check for continuity and check for physical damage on the APLL wire. It is possible for the APLL wire to get pinched onto a ground plane during assembly, which may cause a short and blow a fuse. So if you still experience a black screen after replacing the APLL wire, check the fuses.
+    - **FFC cable installed incorrectly** - The xStation will not start if the FFC cable is not installed correctly. Ensure that it is properly seated in both ends and in the correct orientation, as seen in the [installation guide](https://github.com/x-station/xstation-releases/wiki) for your system.
 
 
 ### Garbled/distorted sound on boot
